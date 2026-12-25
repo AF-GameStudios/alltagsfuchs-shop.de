@@ -1,1 +1,285 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – AlltagsFuchs</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+      --highlight-bg: #fef3c7;
+      --highlight-text: #92400e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      padding: 2.5rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem 0;
+      font-size: 2rem;
+      color: #111827;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin-top: 2.2rem;
+      margin-bottom: 0.75rem;
+      font-size: 1.35rem;
+      color: #111827;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+
+    h3 {
+      margin-top: 1.4rem;
+      margin-bottom: 0.5rem;
+      font-size: 1.08rem;
+      color: #1f2937;
+    }
+
+    p {
+      margin: 0 0 1rem 0;
+    }
+
+    ul {
+      margin: 0 0 1rem 0;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: #f9fafb;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0 1.25rem 0;
+    }
+
+    .contact-box p {
+      margin: 0.25rem 0;
+    }
+
+    .todo {
+      background-color: var(--highlight-bg);
+      color: var(--highlight-text);
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1rem 0.5rem;
+      }
+      .container {
+        padding: 1.5rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Privacy Policy for Mobile Games</h1>
+      <p class="meta"><strong>Brand:</strong> AlltagsFuchs &nbsp;|&nbsp; <strong>Last updated:</strong> December 25, 2026</p>
+    </header>
+
+    <p>
+      This Privacy Policy applies to all mobile applications (games) and related services published under the brand
+      <strong>AlltagsFuchs</strong>, operated as a sole proprietorship (<em>Einzelunternehmen</em>) by
+      <span class="todo">[DEIN VOR- UND NACHNAME]</span>.
+    </p>
+    <p>
+      It explains how information is processed when You download, play, or interact with Our games, view advertisements,
+      or make in-app purchases and subscriptions.
+    </p>
+
+    <h2>1. Data Controller &amp; Contact Information</h2>
+    <div class="contact-box">
+      <p><strong>Company / Brand:</strong> AlltagsFuchs (Einzelunternehmen)</p>
+      <p><strong>Owner:</strong> <span class="todo">[DEIN VOR- UND NACHNAME]</span></p>
+      <p><strong>Address:</strong> <span class="todo">[DEINE STRASSE &amp; HAUSNUMMER, PLZ ORT, GERMANY]</span></p>
+      <p><strong>Email:</strong> <span class="todo">[DEINE E-MAIL-ADRESSE, z. B. info@alltagsfuchs-shop.de]</span></p>
+    </div>
+    <p>
+      If You have questions about this Privacy Policy or wish to exercise Your data protection rights, please contact Us
+      using the email address above.
+    </p>
+
+    <h2>2. Information We Process</h2>
+    <p>
+      We do <strong>not</strong> operate Our own dedicated game servers to collect personal profiles. However, when You
+      use Our games, certain data is processed automatically by the app environment, the app store, or integrated
+      third-party SDKs (e.g., for advertising, billing, and stability).
+    </p>
+
+    <h3>A. Automatically Collected Technical &amp; Usage Data</h3>
+    <p>When You play Our games, technical information may be processed, including:</p>
+    <ul>
+      <li>IP address (often truncated or anonymized depending on the SDK)</li>
+      <li>Device model, manufacturer, and operating system version</li>
+      <li>App version, language, and country/region settings</li>
+      <li>Gameplay progress, session duration, and crash/diagnostic logs</li>
+      <li>Advertising IDs (e.g., Google Advertising ID / AAID) and app-instance identifiers (subject to Your consent where required)</li>
+    </ul>
+
+    <h3>B. Advertising &amp; Consent Data</h3>
+    <p>
+      Our games are supported by advertising (such as banner, interstitial, or rewarded video ads). To display ads,
+      measure performance, and prevent fraud, We integrate third-party advertising networks and a Consent Management
+      Platform (CMP).
+    </p>
+    <ul>
+      <li><strong>Ad Network(s):</strong> <span class="todo">[HIER EINTRAGEN – z. B. Google AdMob (Google LLC / Google Ireland Limited)]</span></li>
+      <li><strong>Consent Management (EEA/UK):</strong> <span class="todo">[z. B. Google User Messaging Platform (UMP) SDK]</span></li>
+    </ul>
+    <p>
+      When You launch Our game in regions where consent is required (such as the European Economic Area or the UK), a
+      consent dialog may appear asking for Your choice regarding personalized advertising and local device storage. You
+      can change or withdraw Your consent at any time via the privacy/consent settings inside the game (if available) or
+      via Your device settings.
+    </p>
+
+    <h3>C. In-App Purchases &amp; Subscriptions</h3>
+    <p>
+      Our games may offer optional in-app purchases (e.g., virtual in-game currency, items) and recurring monthly
+      subscriptions that can be canceled at any time through Your app store account.
+    </p>
+    <ul>
+      <li><strong>Payment Processing:</strong> All payments, billing, and subscription management are processed exclusively by the respective platform operator (<strong>Google Play / Google Ireland Limited</strong> and, if applicable, <strong>Apple App Store</strong>).</li>
+      <li><strong>What We Receive:</strong> We do <strong>not</strong> receive or store Your full payment card details or bank information. We only receive technical transaction/receipt confirmations (e.g., purchase token, product ID, subscription status) needed to unlock the purchased in-game currency or subscription benefits and to prevent fraud.</li>
+    </ul>
+
+    <h3>D. Support Communications</h3>
+    <p>
+      If You contact Us by email, We process Your email address, message content, and any voluntary information You
+      provide solely to handle Your request.
+    </p>
+
+    <h2>3. Purposes &amp; Legal Bases (GDPR)</h2>
+    <p>Where the EU/EEA General Data Protection Regulation (GDPR) applies, We process data based on the following legal bases:</p>
+    <ul>
+      <li><strong>Contract Performance (Art. 6(1)(b) GDPR):</strong> To provide the game, unlock purchased in-game currency, and manage active subscriptions.</li>
+      <li><strong>Consent (Art. 6(1)(a) GDPR &amp; TDDDG):</strong> For personalized advertising, non-essential tracking, and accessing/storing device identifiers for ad purposes (collected via the in-game consent dialog).</li>
+      <li><strong>Legitimate Interests (Art. 6(1)(f) GDPR):</strong> To ensure technical stability, fix crashes, prevent ad/purchase fraud, and provide basic contextual (non-personalized) advertising.</li>
+      <li><strong>Legal Obligations (Art. 6(1)(c) GDPR):</strong> To comply with statutory tax, accounting, or legal retention requirements.</li>
+    </ul>
+
+    <h2>4. Third-Party Service Providers &amp; Data Sharing</h2>
+    <p>We share data only as necessary with:</p>
+    <ul>
+      <li><strong>Platform Operators:</strong> Google Play (and Apple App Store, if applicable) for distribution, billing, and subscription verification.</li>
+      <li><strong>Advertising &amp; Analytics SDKs:</strong> <span class="todo">[LISTE DEINER GENUTZTEN SDKs – z. B. Google AdMob, Unity Engine/Services, Firebase Crashlytics]</span></li>
+      <li><strong>Legal Authorities:</strong> If required by law, court order, or to protect Our rights and prevent abuse.</li>
+    </ul>
+
+    <h2>5. International Data Transfers</h2>
+    <p>
+      Some Service Providers (such as Google or Unity) may process data outside the European Economic Area (e.g., in the
+      United States). Where such transfers occur, We rely on appropriate safeguards required by law, such as EU adequacy
+      decisions (including the EU-U.S. Data Privacy Framework, where certified) or Standard Contractual Clauses (SCCs).
+    </p>
+
+    <h2>6. Data Retention</h2>
+    <p>We retain Personal Data only as long as necessary for the purposes described in this Policy:</p>
+    <ul>
+      <li><strong>Technical &amp; Advertising Data:</strong> Retained according to the respective SDK’s retention settings and Your consent status.</li>
+      <li><strong>Support Emails:</strong> Deleted once Your request is resolved, unless statutory retention periods apply.</li>
+      <li><strong>Purchase/Accounting Records:</strong> Retained as required by German tax and commercial law (typically up to 10 years for business records).</li>
+    </ul>
+
+    <h2>7. Your Privacy Rights</h2>
+    <p>Depending on Your location (especially under the GDPR), You have the right to:</p>
+    <ul>
+      <li>Request <strong>access</strong> to Your Personal Data</li>
+      <li>Request <strong>correction</strong> of inaccurate data</li>
+      <li>Request <strong>erasure</strong> (“right to be forgotten”)</li>
+      <li>Request <strong>restriction</strong> of processing or <strong>object</strong> to processing</li>
+      <li>Request <strong>data portability</strong></li>
+      <li><strong>Withdraw consent</strong> at any time with effect for the future</li>
+      <li>Lodge a <strong>complaint</strong> with a competent data protection supervisory authority (in Germany, the <em>Landesdatenschutzbehörde</em> of Your federal state)</li>
+    </ul>
+
+    <h2>8. Children’s Privacy</h2>
+    <p>
+      Our games are generally <strong>not</strong> directed at children under the age of
+      <span class="todo">[13 / 16 – prüfe deine Altersfreigabe in Google Play]</span>. We do not knowingly collect
+      personal data from children without required parental authorization. If You believe a child has provided Us with
+      personal data, please contact Us immediately.
+    </p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time (for example, when adding a new game feature or SDK). The
+      latest version will always be published at this URL with an updated “Last updated” date.
+    </p>
+
+    <footer>
+      &copy; 2026 AlltagsFuchs &nbsp;|&nbsp; <a href="impressum.html">Impressum / Legal Notice</a>
+    </footer>
+  </main>
+</body>
+</html>
